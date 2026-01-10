@@ -1,5 +1,4 @@
-
- 📧# Email Application (Java)
+# 📧 Email Application (Java)
 
 A simple and beginner-friendly **Email Application** built using **Java**, designed to understand core programming concepts like classes, objects, methods, and user input handling.
 
