@@ -44,4 +44,13 @@ It is created as a **learning project** to strengthen Java fundamentals.
  ┃ ┗ 📄 Email.java  
  ┣ 📄 .classpath  
  ┣ 📄 .project  
- ┗ 📄 README.md  
+ ┗ 📄 README.md 
+
+ 
+---
+
+## 🙋‍♀️ Author
+
+**Jagriti Pathak**  
+🎓 B.Tech Student | Java Learner  
+
